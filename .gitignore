@@ -1,0 +1,4 @@
+.env
+__pycache__/
+.memsearch/
+.DS_Store
