@@ -22,7 +22,7 @@ So the subject line you typed last did most of the work.
 | 7 | **Write the way you talk** | Say it out loud. Would you say it across a table? |
 | 8 | **Think first** | Can you say the one point in one plain sentence? |
 
-Lines 4 and 5 are hard stops. A draft that fails one of them doesn't go out.
+Lines 4 and 5 are hard stops. A draft that fails either doesn't go out.
 
 ## Before and after
 
@@ -32,7 +32,7 @@ A made-up email:
 >
 > At our company we have always believed in excellence. Over the years we have developed a comprehensive methodology that sales organizations can leverage. It is important to have a plan. Also, from this week our 36-point checklist for sales gaps is available.
 
-The news is in the last sentence, where almost nobody arrives. The subject is a pun. And "a checklist" is a thing, not a benefit.
+The news is in the last sentence. The subject is a pun. And "a checklist" is a thing, not a benefit.
 
 After `/tape-to-desk`:
 
@@ -44,7 +44,7 @@ After `/tape-to-desk`:
 >
 > Which deal would you start with?
 
-Same facts, nothing invented. The full check, line by line: [examples/sample.md](./examples/sample.md). 🐯
+Same facts, nothing invented. Line by line: [examples/sample.md](./examples/sample.md). 🐯
 
 ## Install
 
@@ -58,7 +58,7 @@ Open Claude Code and type:
 - `/tape-to-desk draft.md` to check and rewrite a draft
 - `/tape-to-desk start "<topic>" for "<reader>"` to get the one point, the promise and 5 headlines before you write
 
-Start with the next email you're about to send. No Claude Code? Print the [sheet](./tape-to-desk.pdf). It works on paper too.
+Start with the next email you're about to send. No Claude Code? Print the [sheet](./tape-to-desk.pdf).
 
 ## Honest about the source
 
